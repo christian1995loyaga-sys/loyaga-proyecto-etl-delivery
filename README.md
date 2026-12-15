@@ -26,12 +26,11 @@ Pipeline ETL construido en Databricks para analizar la oferta de restaurantes de
 └── README.md
 ```
 
-## Ejecución
+## Entorno y orden de ejecución
 
-1. Clonar el repositorio en Databricks como *Git folder*.
-2. Agregar `seaborn` como dependencia en el panel **Environment** del notebook.
-3. Ejecutar `Notebooks/NB_01_02_03.ipynb` (crea la tabla en Unity Catalog).
-4. Ejecutar `Notebooks/NB_04.ipynb`.
+- **Plataforma:** Databricks (cómputo Serverless, Python 3.12) con Unity Catalog.
+- **Librerías:** `os`, `pandas`, `numpy`, `matplotlib` y `seaborn` (agregada como dependencia del entorno del notebook).
+- **Orden:** primero `NB_01_02_03.ipynb`, que crea la tabla en Unity Catalog; luego `NB_04.ipynb`, que la consulta.
 
 ## Fuente de datos
 
